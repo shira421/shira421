@@ -6,8 +6,6 @@
 <img src="https://img.shields.io/badge/Singapore-EF3340?style=flat" alt="Singapore">
 </p>
 
-Currently dabbling with FPGAs.
-
 ### Past Projects
 <p align="center">
 <a href="https://github.com/shira421/cg3207_labs"><img src="assets/repo2.svg" width="50%" align="top" alt="Repository cg3207_labs. CG3207 Computer Architecture. A RISC-V processor in Verilog on a Nexys 4 FPGA. Language: Verilog. 0 stars, 0 forks."></a><a href="https://github.com/shira421/claude-hackathon"><img src="assets/repo5.svg" width="50%" align="top" alt="Repository open-suite. Hackathon · forked from lukeai-tan/open-suite. OpenSuite: a free, local-first desktop app that replaces paid PDF and slide tools. Language: TypeScript. 0 stars, 0 forks."></a><br>
